@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>عالم الثقافة</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section id="home" class="page active">
+    <h1>🌍 عالم الثقافة</h1>
+
+    <button onclick="showPage('postsPage')">📚 عرض المقالات</button>
+    <button onclick="showPage('addPage')">✍️ نشر مقالة</button>
+
+    <div class="categories">
+        <h3>📂 التصنيفات</h3>
+        <span class="category-btn" onclick="filterCategory('الكل')">الكل</span>
+        <span class="category-btn" onclick="filterCategory('تطوير ذات')">تطوير ذات</span>
+        <span class="category-btn" onclick="filterCategory('تاريخ')">تاريخ</span>
+        <span class="category-btn" onclick="filterCategory('فلسفة')">فلسفة</span>
+        <span class="category-btn" onclick="filterCategory('كتب')">كتب</span>
+    </div>
+</section>
+
+<section id="postsPage" class="page">
+    <h2>📚 المقالات</h2>
+    <div id="posts"></div>
+    <button onclick="showPage('home')">⬅️ رجوع</button>
+</section>
+
+<section id="addPage" class="page">
+    <h2>✍️ اكتب مقالتك</h2>
+
+    <input type="text" id="title" placeholder="عنوان المقال">
+
+    <select id="category">
+        <option>تطوير ذات</option>
+        <option>تاريخ</option>
+        <option>فلسفة</option>
+        <option>كتب</option>
+    </select>
+
+    <input type="file" id="image">
+
+    <textarea id="content" placeholder="اكتب المحتوى..."></textarea>
+
+    <button onclick="addPost()">نشر</button>
+    <button onclick="showPage('home')">⬅️ رجوع</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
